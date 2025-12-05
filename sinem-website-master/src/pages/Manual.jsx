@@ -9,15 +9,24 @@ export default function Manual() {
   // Las imágenes deben estar en la carpeta public/images/
   
   const imagenesUsuarioComun = [
-    // Añade aquí las rutas de las imágenes para la sección Usuario Común
-    // Ejemplo: "/images/usuario1.png",
-    // Ejemplo: "/images/usuario2.jpg",
+  "/images/iniciose.jpeg",
+  "/images/registro.jpeg",
+  "/images/home.png",
+  "/images/carrito.png",
+  "/images/compras.png",
+  "/images/perfil.png",
+
+  
   ];
 
   const imagenesVendedor = [
-    // Añade aquí las rutas de las imágenes para la sección Vendedor
-    // Ejemplo: "/images/vendedor1.png",
-    // Ejemplo: "/images/vendedor2.jpg",
+  "/images/productos.png",
+  "/images/agregarproducto1.jpeg",
+  "/images/agregarproducto2.jpeg",
+  "/images/ventas.png",
+  "/images/perfilx2.png",
+
+
   ];
 
   return (
